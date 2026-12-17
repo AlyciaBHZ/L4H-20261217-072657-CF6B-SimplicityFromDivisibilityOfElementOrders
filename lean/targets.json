@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906",
+      "source": {
+        "revision": "051fb55209578187407db2ee412f148c6fe18cae",
+        "path": "README.md",
+        "sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
+        "authors": [
+          "M. Amiri"
+        ],
+        "locator": "Formal Conjectures, Kourovka 21.2, question at lines 33 to 35 and declaration at lines 40 to 45",
+        "prior_credit": "M. Amiri posed this question in the Kourovka Notebook. The Formal Conjectures authors restate it and record the case of a cyclic target of prime order."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite group and $S$ a finite simple group. If a bijection $f:G\\to S$ satisfies $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$ for every $x\\in G$, must $G$ be simple?",
+          "title": "Can divisibility of element orders force a finite group to be simple?",
+          "value": "A positive answer would let a matching of element orders rule out every proper nontrivial normal subgroup of the first group."
+        },
+        "zh": {
+          "statement": "设 $G$ 是有限群，$S$ 是有限单群。若存在双射 $f:G\\to S$，使每个 $x\\in G$ 都满足 $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$，则 $G$ 一定是单群吗？",
+          "title": "元素阶的整除条件能否保证原群是单群",
+          "value": "如果答案肯定，仅凭元素阶的这种匹配就能排除原群中所有非平凡真正规子群。"
+        }
+      }
+    }
+  }
 }
