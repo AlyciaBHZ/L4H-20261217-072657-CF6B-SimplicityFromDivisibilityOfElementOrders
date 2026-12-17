@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$G$ be a finite group",
+      "id": "finite",
+      "lean_fragment": "[Group G] [Group S] [Finite G] [Finite S]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$S$ be a finite simple group",
+      "id": "target",
+      "lean_fragment": "[IsSimpleGroup S]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "bijection $f:G\\to S$",
+      "id": "matching",
+      "lean_fragment": "∀ f : G ≃ S",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$|x|$ divides $|f(x)|$ for all $x\\in G$",
+      "id": "orders",
+      "lean_fragment": "∀ x : G, orderOf x ∣ orderOf (f x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must $G$ necessarily be\nsimple?",
+      "id": "conclusion",
+      "lean_fragment": "→ IsSimpleGroup G",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-051fb55209578187407db2ee412f148c6fe18cae",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would let a matching of element orders rule out every proper nontrivial normal subgroup of the first group.",
+      "credit": "M. Amiri posed this question in the Kourovka Notebook. The Formal Conjectures authors restate it and record the case of a cyclic target of prime order.",
+      "motivation": "The groups have equal size. The order condition also limits how many elements can have orders divisible by any given integer. Does this constrain normal subgroups?",
+      "statement": "Let $G$ be a finite group and $S$ a finite simple group. If a bijection $f:G\\to S$ satisfies $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$ for every $x\\in G$, must $G$ be simple?",
+      "title": "Can divisibility of element orders force a finite group to be simple?"
+    },
+    "zh": {
+      "contribution": "如果答案肯定，仅凭元素阶的这种匹配就能排除原群中所有非平凡真正规子群。",
+      "credit": "M. Amiri 在《考罗夫卡笔记》中提出此问。Formal Conjectures 作者在独立题页上重述原题，并说明了目标群为素数阶循环群的情形。",
+      "motivation": "两个群的阶相同。对任意正整数，原群中元素阶为它的倍数的元素个数也不能超过目标群中的相应个数。这能限制正规子群吗？",
+      "statement": "设 $G$ 是有限群，$S$ 是有限单群。若存在双射 $f:G\\to S$，使每个 $x\\in G$ 都满足 $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$，则 $G$ 一定是单群吗？",
+      "title": "元素阶的整除条件能否保证原群是单群"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders",
+  "review_scope": {
+    "boundary_cases": "The trivial target is excluded by simplicity. A prime order target forces equal prime cardinalities. The identity has order one and the condition includes it.",
+    "correspondence": {
+      "conclusion": "Let $G$ be a finite group and $S$ a finite simple group. If a bijection $f:G\\to S$ satisfies $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$ for every $x\\in G$, must $G$ be simple?",
+      "correspondence": "The source assumes existence of a bijection. Given any such witness, the universal implication proves the same conclusion. Conversely a particular bijection satisfying the order condition supplies the existential witness. The conclusion is independent of which witness is used.",
+      "definitions": "The order of an element is its least positive power giving the identity. Equiv records a bijection without imposing any homomorphism condition.",
+      "hypotheses": "The bijection is between the underlying sets. It need not respect multiplication. A simple group is nontrivial and has no proper nontrivial normal subgroup. Cyclic groups of prime order are included.",
+      "reviewer": "site-review-S6bCQJ4SLSPkT1YquIZnfidG0Runob4nWZ8ecUzkdDY",
+      "scope": "All finite simple targets, including those of prime order. Only simplicity of the domain is requested.",
+      "source_statement": "Let $S$ be a finite simple group, and let $G$ be a finite group for which there exists a\nbijection $f:G\\to S$ such that $|x|$ divides $|f(x)|$ for all $x\\in G$. Must $G$ necessarily be\nsimple?"
+    },
+    "dependencies": "Mathlib groups, finite types, element orders, divisibility, set equivalences and simple groups.",
+    "domains": "Two finite groups with the second simple, and equivalences of their underlying sets.",
+    "nonvacuity": "A cyclic group of prime order and its identity bijection satisfy the hypotheses.",
+    "preparer": "site-publication-051fb55209578187407db2ee412f148c6fe18cae",
+    "reviewer": "site-review-S6bCQJ4SLSPkT1YquIZnfidG0Runob4nWZ8ecUzkdDY",
+    "source_sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
+    "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "M. Amiri"
+    ],
+    "locator": "Formal Conjectures, Kourovka 21.2, question at lines 33 to 35 and declaration at lines 40 to 45",
+    "path": "README.md",
+    "prior_credit": "M. Amiri posed this question in the Kourovka Notebook. The Formal Conjectures authors restate it and record the case of a cyclic target of prime order.",
+    "revision": "051fb55209578187407db2ee412f148c6fe18cae",
+    "sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0"
+  },
+  "source_digest": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
+  "sources": {
+    "README.md": {
+      "sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.SpecificGroups.Cyclic\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G S : Type) [Group G] [Group S] [Finite G] [Finite S] [IsSimpleGroup S],\n    ∀ f : G ≃ S, (∀ x : G, orderOf x ∣ orderOf (f x)) → IsSimpleGroup G",
+    "state": "preparing",
+    "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906"
+  },
+  "target_id": "proposition"
+}
