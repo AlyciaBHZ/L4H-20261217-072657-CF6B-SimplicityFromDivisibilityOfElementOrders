@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "允许交换群，定义也允许考察平凡的原群。",
+      "clause": "finite",
+      "conclusion": "目标询问的对象仍是任意有限群 G。",
+      "definitions": "有限性由两个 Finite 实例分别提供。",
+      "dependencies": "有限性通过类型类传入，未要求选定枚举。",
+      "hypotheses": "两边各有群结构，未附加交换性或同构。",
+      "nonvacuity": "取相同的素数阶群就得到满足有限性的实例。",
+      "quantifiers": "两组类型参数全称量化，次序互换无依赖。",
+      "scope_and_credit": "这对应原题第三十三行的两个有限群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数阶循环群满足条件，未限定非交换。",
+      "clause": "target",
+      "conclusion": "此处是目标群的假设，原群的单性待证。",
+      "definitions": "单群非平凡且正规子群只可能平凡或全群。",
+      "dependencies": "群结构与单群类都来自同一套数学库定义。",
+      "hypotheses": "没有预先对待证的群 G 施加单性条件。",
+      "nonvacuity": "素数阶单性可直接用所引的库定理得到。",
+      "quantifiers": "单性条件只作用于任取的目标群 S。",
+      "scope_and_credit": "题面中英两版和原文件都允许素数阶单群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "不限制单位元的像，也未要求双射是群同态。",
+      "clause": "matching",
+      "conclusion": "原群是否单独立于所选双射，故可移动量词。",
+      "definitions": "类型等价就是集合双射，无需保持群乘法。",
+      "dependencies": "独立检验从存在见证消去与反向打包的证明。",
+      "hypotheses": "双射由原群指向目标群，且各元素共用它。",
+      "nonvacuity": "取原群等于目标群，恒等映射给出合法实例。",
+      "quantifiers": "存在双射置于前件，等价于对每个双射给出蕴含。",
+      "scope_and_credit": "已比对原文件第四十四行及双语题面方向。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "单位元的阶为一，仍参与全称条件且自动整除。",
+      "clause": "orders",
+      "conclusion": "此条件是推出原群单性的前件之一。",
+      "definitions": "orderOf 取群元素的阶，竖线是自然数整除。",
+      "dependencies": "两个元素阶各自采用所在群的乘法结构。",
+      "hypotheses": "元素阶必须整除对应像的阶，未倒置方向。",
+      "nonvacuity": "同一个单群取恒等映射时整除由自反性给出。",
+      "quantifiers": "在给定同一个双射之后再对原群元素全称量化。",
+      "scope_and_credit": "原文对元素阶的说明和第三十四行一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数阶情形也可用同一结论，并未排除。",
+      "clause": "conclusion",
+      "conclusion": "只问原群是否单，未加强到与目标群同构。",
+      "definitions": "IsSimpleGroup G 包含非平凡性与正规子群限制。",
+      "dependencies": "在原声明的假设下编译了两个方向的蕴含。",
+      "hypotheses": "结论使用前述双射和逐点整除，没有补强前提。",
+      "nonvacuity": "素数阶两群的实例在本地验证了该结论。",
+      "quantifiers": "对所有合法的原群和目标群要求同一结论。",
+      "scope_and_credit": "原文件以占位证明结束，部分群族结果只作补充。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5f5e314e73773b6c9ca970a22e756026406c7ae739c5f510644a79fb90d889c0",
+  "repository": "lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders",
+  "reviewer_operation": "site-review-S6bCQJ4SLSPkT1YquIZnfidG0Runob4nWZ8ecUzkdDY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "逐行核对第33至45行。题面量化所有有限群 G 和有限单群 S，保留从 G 到 S 的集合双射、对每个元素的阶整除和 G 为单群的结论。已编译存在双射作前件与对每个双射作蕴含的双向证明。素数阶说明另列，未读成一般性的解答。",
+  "source_digest": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
+  "target_id": "proposition"
+}
