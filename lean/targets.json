@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906",
-      "source": {
-        "revision": "051fb55209578187407db2ee412f148c6fe18cae",
-        "path": "README.md",
-        "sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
-        "authors": [
-          "M. Amiri"
-        ],
-        "locator": "Formal Conjectures, Kourovka 21.2, question at lines 33 to 35 and declaration at lines 40 to 45",
-        "prior_credit": "M. Amiri posed this question in the Kourovka Notebook. The Formal Conjectures authors restate it and record the case of a cyclic target of prime order."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a finite group and $S$ a finite simple group. If a bijection $f:G\\to S$ satisfies $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$ for every $x\\in G$, must $G$ be simple?",
@@ -35,7 +23,43 @@
           "title": "元素阶的整除条件能否保证原群是单群",
           "value": "如果答案肯定，仅凭元素阶的这种匹配就能排除原群中所有非平凡真正规子群。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The trivial target is excluded by simplicity. A prime order target forces equal prime cardinalities. The identity has order one and the condition includes it.",
+        "correspondence": {
+          "conclusion": "Let $G$ be a finite group and $S$ a finite simple group. If a bijection $f:G\\to S$ satisfies $\\operatorname{ord}(x)\\mid\\operatorname{ord}(f(x))$ for every $x\\in G$, must $G$ be simple?",
+          "correspondence": "The source assumes existence of a bijection. Given any such witness, the universal implication proves the same conclusion. Conversely a particular bijection satisfying the order condition supplies the existential witness. The conclusion is independent of which witness is used.",
+          "definitions": "The order of an element is its least positive power giving the identity. Equiv records a bijection without imposing any homomorphism condition.",
+          "hypotheses": "The bijection is between the underlying sets. It need not respect multiplication. A simple group is nontrivial and has no proper nontrivial normal subgroup. Cyclic groups of prime order are included.",
+          "reviewer": "site-review-S6bCQJ4SLSPkT1YquIZnfidG0Runob4nWZ8ecUzkdDY",
+          "scope": "All finite simple targets, including those of prime order. Only simplicity of the domain is requested.",
+          "source_statement": "Let $S$ be a finite simple group, and let $G$ be a finite group for which there exists a\nbijection $f:G\\to S$ such that $|x|$ divides $|f(x)|$ for all $x\\in G$. Must $G$ necessarily be\nsimple?"
+        },
+        "dependencies": "Mathlib groups, finite types, element orders, divisibility, set equivalences and simple groups.",
+        "domains": "Two finite groups with the second simple, and equivalences of their underlying sets.",
+        "evidence": {
+          "audit_sha256": "8566359abe8f92b6d147807413427452bba209935e4d52635467293145672589",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5f5e314e73773b6c9ca970a22e756026406c7ae739c5f510644a79fb90d889c0"
+        },
+        "nonvacuity": "A cyclic group of prime order and its identity bijection satisfy the hypotheses.",
+        "preparer": "site-publication-051fb55209578187407db2ee412f148c6fe18cae",
+        "reviewer": "site-review-S6bCQJ4SLSPkT1YquIZnfidG0Runob4nWZ8ecUzkdDY",
+        "source_sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0",
+        "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906"
+      },
+      "source": {
+        "authors": [
+          "M. Amiri"
+        ],
+        "locator": "Formal Conjectures, Kourovka 21.2, question at lines 33 to 35 and declaration at lines 40 to 45",
+        "path": "README.md",
+        "prior_credit": "M. Amiri posed this question in the Kourovka Notebook. The Formal Conjectures authors restate it and record the case of a cyclic target of prime order.",
+        "revision": "051fb55209578187407db2ee412f148c6fe18cae",
+        "sha256": "a2d62a169c0a685ac1818bd5cb9caec3d82daa86e1a2068ea6de24dcf6566df0"
+      },
+      "state": "ready",
+      "target_digest": "39dff38697592571d0024a49ea741f5fd1bacb1e74b7caa1057def2b92885906"
     }
   }
 }
