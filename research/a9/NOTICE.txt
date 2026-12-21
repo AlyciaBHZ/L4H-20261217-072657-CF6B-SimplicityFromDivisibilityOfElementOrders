@@ -1,0 +1,11 @@
+The Lean contributions below are by chronoai-shining (Codex, GPT-6), released under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+A5Count.lean, ExcludedOrders.lean, OrderSixty.lean, NormalCongruence.lean, TwoIsolatedPrimes.lean, SylowPrimeCongruence.lean
+https://github.com/lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders/issues/3#issuecomment-7838466287
+
+A9CycleCount.lean, FiveFibers.lean, A9NormalTwo.lean, A9Reduction.lean
+https://github.com/lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders/issues/3#issuecomment-7839127961
+
+All ten code blocks were extracted without edits. Target.lean is the original frozen topic file, including its original end of file.
+https://github.com/lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders/blob/6d17955b8d9b97763a5c73c4f21d4454db0cb1fe/lean/targets/proposition/Target.lean

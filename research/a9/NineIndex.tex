@@ -1,0 +1,64 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,hyperref}
+\begin{document}
+\section*{Excluding index three for the alternating target of degree nine}
+Consider Amiri's Kourovka question 21.2 for $S=A_9$.
+Assume $f:G\to A_9$ is bijective and $o(x)\mid o(f(x))$ for every $x$.
+The \href{https://github.com/lean4human/L4H-20261217-072657-CF6B-SimplicityFromDivisibilityOfElementOrders/issues/3\#issuecomment-7839127961}{previous Lean reduction}
+leaves only a proper normal subgroup $N$ of index three. We exclude
+it without the classification of finite simple groups.
+The \href{https://github.com/ai-math-notes/kourovka-21-2/blob/d5ff805d5d29c417ae836a90ce85e5c48d3fb24e/note.md#L705-L718}{earlier computational work}
+already treats this target.
+
+The cycle types of order prime to three, omitting fixed points, are
+\[
+\begin{array}{c|rrrrrrrr}
+ &1&2^2&2^4&4\,2&4^2&5&5\,2^2&7\\ \hline
+ \#&1&378&945&7560&11340&3024&9072&25920
+\end{array}
+\]
+by the usual cycle count $9!/\prod_i i^{a_i}a_i!$ including fixed points.
+All $58240$ preimages are of order prime to three, hence lie in $N$
+by the quotient map. Thus $N$ has order $60480=27\cdot2240$ and
+at most $2240$ elements whose orders are divisible by three.
+No element has order divisible by $21$, since the images would require
+at least ten letters.
+
+For clarity we give the counting lemma. For a set of primes $\pi$ let
+$a_\pi(H)$ count the elements of a finite group $H$ of order supported on
+$\pi$, including the identity. Then $|H|_\pi$ divides $a_\pi(H)$.
+Decompose each element into its commuting $\pi$ and $\pi'$ parts by
+taking powers in the cyclic group it generates. Uniqueness follows by
+raising a commuting product to exponents that are $1$ on one part and
+$0$ on the other. Summing over representatives of $\pi'$ classes gives
+\[
+ |H|=\sum_{[r]}[H:C_H(r)]a_\pi(C_H(r)).
+\]
+For noncentral $r$ each term is divisible by $|H|_\pi$ by induction on
+$|H|$. The central terms total $|Z(H)|_{\pi'}a_\pi(H)$ by the abelian
+decomposition, with coefficient coprime to $|H|_\pi$. This proves the lemma.
+
+Apply the formula with $\pi$ all primes other than three. Each nonidentity
+$3$-element class contributes at least
+$[N:C_N(r)]|C_N(r)|_{3'}\ge2240$ elements of order divisible by three.
+Cauchy's theorem gives such a class, so it is unique and all its elements
+have order three. Equality requires $|C_N(r)|_3=27$. Write
+$|C_N(r)|=27d$, where $d\mid320$ since an element of order seven in the
+centralizer would give order $21$. Apply the lemma now with $\pi=\{3\}$:
+\[
+ 27\mid 1+2240/d,\qquad d\equiv1\pmod{27}.
+\]
+The divisors $2^i5^j$ with $0\le i\le6,\,0\le j\le1$ leave only $d=1$.
+
+An element carrying $r$ to $r^{-1}$ by conjugation has square in $C_N(r)$
+and thus its $27$th power is an involution $t$ still inverting $r$.
+It normalizes $P=C_N(r)$ and fixes only the identity in $P$, since the
+centralizer of any nonidentity element of $P$ has odd order.
+For the induced automorphism $\tau$, the map $x\mapsto x^{-1}\tau(x)$
+is injective (equal outputs give a fixed $yx^{-1}$), hence surjective.
+Every output is inverted by $\tau$, so $P$ is abelian.
+Every Sylow $3$-subgroup is conjugate to $P$ and any one containing a
+nonidentity $3$-element must equal its centralizer. Their nonidentity
+parts therefore partition the $2240$ nonidentity $3$-elements into blocks
+of $26$, impossible.
+\end{document}
